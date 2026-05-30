@@ -1,0 +1,30 @@
+{
+  "name": "garden-of-wonder",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "clean": "node -e \"try { require('fs').rmSync('.next', { recursive: true, force: true }); console.log('.next removed'); } catch (e) { }\"",
+    "dev": "next dev",
+    "dev:4000": "next dev -p 4000",
+    "build": "next build",
+    "start": "next start",
+    "start:4000": "next start -p 4000",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.2.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.0.0"
+  }
+}
